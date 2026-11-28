@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://i.pinimg.com/originals/8e/75/2c/8e752cf446947d3d01c0eaaf9e1504e2.gif" alt="" width="150">
+</p>
 
 <p align="center">
   <samp>
@@ -7,8 +10,4 @@
     <a href="">tweets</a> .
     <a href="">discord</a>
   </samp>
-</p>
-
-<p align="center">
-  <img src="https://i.pinimg.com/originals/6e/e8/07/6ee8071fdcbbc3f6a0190808013aaa47.gif" alt="" width="150">
 </p>
